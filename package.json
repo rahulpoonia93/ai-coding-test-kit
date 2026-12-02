@@ -1,0 +1,13 @@
+{
+  "name": "ai-coding-test-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Give two AI coding setups the same task, then score both with hidden browser tests, Lighthouse and a scorecard.",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "lighthouse": "^13.6.0"
+  }
+}
